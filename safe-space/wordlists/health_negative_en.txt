@@ -1,0 +1,215 @@
+disease
+illness
+sickness
+cancer
+tumor
+malignancy
+metastasis
+leukemia
+lymphoma
+melanoma
+sarcoma
+carcinoma
+infection
+virus
+bacteria
+fungus
+parasite
+pathogen
+contagion
+epidemic
+pandemic
+outbreak
+plague
+smallpox
+ebola
+zika
+dengue
+malaria
+tuberculosis
+pneumonia
+influenza
+flu
+covid
+aids
+hiv
+herpes
+hpv
+hepatitis
+syphilis
+gonorrhea
+chlamydia
+std
+sti
+pain
+ache
+headache
+migraine
+backache
+toothache
+stomachache
+cramps
+spasm
+inflammation
+swelling
+fever
+chills
+nausea
+vomiting
+diarrhea
+constipation
+indigestion
+heartburn
+acid reflux
+ulcer
+gastritis
+colitis
+irritable bowel
+crohn's
+celiac
+diabetes
+hyperglycemia
+hypoglycemia
+obesity
+anorexia
+bulimia
+malnutrition
+dehydration
+fatigue
+insomnia
+sleep deprivation
+nightmare
+apnea
+narcolepsy
+asthma
+bronchitis
+emphysema
+copd
+pneumothorax
+heart disease
+heart attack
+stroke
+hypertension
+hypotension
+arrhythmia
+atherosclerosis
+aneurysm
+angina
+heart failure
+cardiac arrest
+anemia
+leukemia
+thrombosis
+hemophilia
+anemia
+kidney disease
+renal failure
+dialysis
+nephritis
+cystitis
+incontinence
+kidney stones
+liver disease
+cirrhosis
+hepatitis
+jaundice
+fatty liver
+pancreatitis
+gallstones
+neurological disorder
+alzheimer's
+parkinson's
+epilepsy
+seizure
+multiple sclerosis
+als
+dementia
+stroke
+brain tumor
+concussion
+migraine
+neuropathy
+mental illness
+depression
+anxiety
+bipolar
+schizophrenia
+ptsd
+ocd
+adhd
+autism
+psychosis
+paranoia
+delusion
+hallucination
+suicide
+self-harm
+addiction
+alcoholism
+drug abuse
+overdose
+withdrawal
+tobacco
+nicotine
+smoking
+lung cancer
+emphysema
+copd
+asthma
+allergies
+hay fever
+anaphylaxis
+eczema
+psoriasis
+acne
+rosacea
+dermatitis
+hives
+rash
+burn
+blister
+wound
+ulcer
+sore
+infection
+abscess
+gangrene
+amputation
+fracture
+sprain
+dislocation
+arthritis
+osteoporosis
+rheumatism
+gout
+scoliosis
+herniated disc
+tendonitis
+carpal tunnel
+repetitive strain
+injury
+trauma
+concussion
+contusion
+laceration
+abrasion
+puncture
+hemorrhage
+aneurysm
+blood clot
+embolism
+aneurysm
+hypertension
+hypotension
+shock
+sepsis
+complication
+relapse
+chronic
+terminal
+fatal
+death
+mortality
+funeral
+grief
+bereavement

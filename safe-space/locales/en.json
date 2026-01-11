@@ -1,0 +1,19 @@
+{
+  "title": "Safe Space",
+  "language_selector": {
+    "title": "Choose Language",
+    "description": "Please select your preferred language to continue."
+  },
+  "categories": {
+    "title": "Ready Categories",
+    "politics": "Politics",
+    "violence": "Violence",
+    "swearing": "Swearing",
+    "spoilers": "Spoilers",
+    "negative_emotions": "Negative Emotions",
+    "religion": "Religion",
+    "health_negative": "Health (Negative)"
+  },
+  "your_words": "Your Words",
+  "save": "Save"
+}

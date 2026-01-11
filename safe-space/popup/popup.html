@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=350, initial-scale=1.0">
+  <title>Safe Space</title>
+  <link rel="stylesheet" href="popup.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <!-- Language Selection Modal -->
+  <div id="languageModal" class="modal">
+    <div class="modal-content">
+      <h2 id="languageModalTitle">Choose Language</h2>
+      <p id="languageModalDescription">Please select your preferred language to continue.</p>
+      <div class="language-selector">
+        <button class="language-option" data-lang="en">
+          <i class="fas fa-globe-americas"></i>
+          <span>English</span>
+        </button>
+        <button class="language-option" data-lang="ru">
+          <i class="fas fa-globe-europe"></i>
+          <span>Русский</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Container -->
+  <div id="mainContainer" class="container hidden">
+    <div class="header">
+      <div class="logo-container">
+        <img src="icons/icon128.png" alt="Safe Space Logo" class="logo">
+        <h1 id="title">Safe Space</h1>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat-item">
+        <i class="fas fa-shield-alt"></i>
+        <span id="activeFilters">0</span>
+        <small id="activeFiltersLabel">Active Filters</small>
+      </div>
+      <div class="stat-item">
+        <i class="fas fa-list"></i>
+        <span id="blockedWords">0</span>
+        <small id="blockedWordsLabel">Blocked Words</small>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="section">
+        <h2 id="categoriesTitle">Content Categories</h2>
+        <div class="search-container">
+          <i class="fas fa-search"></i>
+          <input type="text" id="categorySearch" placeholder="Search categories...">
+        </div>
+        <div id="defaultCategories" class="categories-grid"></div>
+      </div>
+
+      <div class="section">
+        <div class="custom-list-header">
+          <h2 id="customWordsTitle">Custom Word List</h2>
+          <button id="openCustomListModal" class="btn small">
+            <i class="fas fa-plus"></i>
+            <span id="addWordsButtonText">Add Words</span>
+          </button>
+        </div>
+        <div id="customWordsDisplay" class="custom-words">
+          <p class="no-words">No custom words added yet</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <button id="saveSettings" class="btn primary">
+        <i class="fas fa-save"></i>
+        <span id="saveSettingsText">Save Settings</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Custom List Modal -->
+  <div id="customListModal" class="modal">
+    <div class="modal-content">
+      <h2 id="customListModalTitle">Add Custom Words</h2>
+      <p id="customListModalDescription">Enter words separated by commas</p>
+      <textarea id="customWords" placeholder="e.g. word1, word2, word3"></textarea>
+      <div class="modal-buttons">
+        <button id="closeCustomListModal" class="btn secondary">Cancel</button>
+        <button id="saveCustomWords" class="btn primary">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

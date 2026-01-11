@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "Safe Space",
+  "version": "1.0",
+  "description": "Filter negative content in social networks",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": "icons/icon16.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.facebook.com/*",
+        "*://*.twitter.com/*",
+        "*://*.instagram.com/*",
+        "*://*.vk.com/*",
+        "*://*.ok.ru/*",
+        "*://*.reddit.com/*"
+      ],
+      "js": ["content.js"]
+    }
+  ],
+  "permissions": ["storage"],
+  "web_accessible_resources": [
+    {
+      "resources": ["locales/*", "wordlists/*"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
