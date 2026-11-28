@@ -1,0 +1,88 @@
+import heapq
+import json
+
+
+def load_graph(filename="graph.json"):
+    try:
+        with open(filename, "r", encoding="utf-8") as file:
+            return json.load(file)
+    except FileNotFoundError:
+        return {
+            "Z": [["TV", 2]],
+            "K": [["TV", 1], ["N", 1]],
+            "TV": [["Z", 2], ["K", 1], ["TG", 1], ["BB", 2]],
+            "TG": [["TV", 1], ["BB", 1], ["M", 3]],
+            "BB": [["TV", 2], ["TG", 1], ["BN", 3], ["B", 2]],
+            "N": [["K", 1], ["B", 3]],
+            "BN": [["BB", 3], ["B", 2], ["PK", 4]],
+            "B": [["BB", 2], ["N", 3], ["BN", 2], ["M", 5]],
+            "M": [["TG", 3], ["B", 5], ["PK", 6]],
+            "PK": [["BN", 4], ["M", 6]],
+        }
+
+
+def find_shortest_path(graph, start, end, forbidden_city="M"):
+    distances = {city: float("inf") for city in graph}
+    distances[start] = 0
+    previous = {city: None for city in graph}
+    priority_queue = [(0, start)]
+
+    while priority_queue:
+        current_time, current_city = heapq.heappop(priority_queue)
+
+        if current_city == end:
+            break
+
+        if current_time > distances[current_city]:
+            continue
+
+        for neighbor, weight in graph.get(current_city, []):
+            if neighbor == forbidden_city:
+                continue
+
+            new_time = current_time + weight
+            if new_time < distances[neighbor]:
+                distances[neighbor] = new_time
+                previous[neighbor] = current_city
+                heapq.heappush(priority_queue, (new_time, neighbor))
+
+    path = []
+    curr = end
+    while curr is not None:
+        path.append(curr)
+        curr = previous[curr]
+    path.reverse()
+
+    return distances[end], path
+
+
+def format_time(total_hours):
+    hours = int(total_hours) % 24
+    minutes = int(round((total_hours - int(total_hours)) * 60))
+    return f"{hours:02d}:{minutes:02d}"
+
+
+def main():
+    graph = load_graph("graph.json")
+    start_city = "Z"
+    end_city = "N"
+    start_hour = 8  # Старт доставки: 08:00
+
+    travel_hours, route = find_shortest_path(
+        graph, start_city, end_city, forbidden_city="M"
+    )
+    arrival_hours = start_hour + travel_hours
+
+    travel_time_str = format_time(travel_hours)
+    arrival_time_str = format_time(arrival_hours)
+
+    print("=" * 55)
+    print(f"ОТЧЁТ О ДОСТАВКЕ ({start_city} -> {end_city})")
+    print("=" * 55)
+    print(f"Итоговое время в пути:    {travel_time_str}")
+    print(f"Расчётное время прибытия: {arrival_time_str}")
+    print("=" * 55)
+
+
+if __name__ == "__main__":
+    main()
